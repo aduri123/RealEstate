@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentic AI for Real Estate GIS — Index</title>
+  <meta name="description" content="Index page summarizing Agentic AI agents for Real Estate GIS with SPAR integration, architecture, and example flow." />
+  <style>
+    :root{
+      --bg:#f8fafc; --panel:#ffffff; --ink:#0f172a; --muted:#475569;
+      --brand:#2563eb; --brand-2:#06b6d4; --accent:#10b981;
+      --pastel-a:#e0f2fe; --pastel-b:#dcfce7; --pastel-c:#fde68a; --pastel-d:#f5d0fe;
+      --ring:#cbd5e1;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,system-ui,-apple-system,Arial,sans-serif;line-height:1.55}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1200px;margin:0 auto;padding:48px 20px}
+    header{position:sticky;top:0;z-index:40;background:rgba(248,250,252,.85);backdrop-filter:saturate(180%) blur(6px);border-bottom:1px solid var(--ring)}
+    .nav{display:flex;gap:16px;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:14px 20px}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:800}
+    .brand .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+    .nav a{font-weight:600;color:var(--muted)}
+    .nav a:hover{color:var(--ink)}
+    .hero{padding:40px 0 12px 0}
+    .title{font-size:36px;letter-spacing:-0.02em;margin:0 0 8px 0}
+    .subtitle{color:var(--muted);max-width:900px}
+    .grid{display:grid;gap:18px}
+    @media (min-width:960px){.grid.cols-2{grid-template-columns:1fr 1fr}.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--panel);border:1px solid var(--ring);border-radius:16px;padding:18px;box-shadow:0 1px 1px rgba(2,6,23,0.04)}
+    .card h3{margin:0 0 10px 0;font-size:18px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:600;font-size:12px;border:1px solid var(--ring);background:#fff}
+    .note{font-size:14px;color:var(--muted)}
+    table{width:100%;border-collapse:separate;border-spacing:0}
+    th,td{padding:12px 12px;text-align:left;vertical-align:top}
+    thead th{font-size:13px;color:var(--muted);border-bottom:1px solid var(--ring);text-transform:uppercase;letter-spacing:.04em}
+    tbody tr td{border-top:1px solid var(--ring)}
+    tbody tr:first-child td{border-top:none}
+    .emoji{font-size:18px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:#fff;border:1px solid var(--ring);font-size:12px}
+    .stack{display:flex;flex-wrap:wrap;gap:8px}
+    .flow{display:grid;gap:10px}
+    .flow .step{display:flex;gap:10px;align-items:flex-start}
+    .num{width:28px;height:28px;display:grid;place-items:center;background:var(--pastel-a);border:1px solid var(--ring);border-radius:8px;font-weight:800}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#fff;border:1px solid var(--ring);padding:2px 6px;border-radius:6px;font-size:12px}
+    .section-title{font-size:22px;margin:0 0 8px 0}
+    .section-lead{margin:0 0 14px 0;color:var(--muted)}
+    .chip{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--pastel-b);border:1px solid var(--ring);font-size:12px}
+    .diagram{width:100%;border:1px dashed var(--ring);border-radius:14px;background:#fff;padding:16px;position:relative;overflow:hidden}
+    .diagram .lane{display:flex;gap:10px;align-items:center;margin:8px 0}
+    .box{flex:1;border:1px solid var(--ring);border-radius:12px;padding:10px;background:#fff;text-align:center}
+    .lane .box:nth-child(1){background:var(--pastel-a)}
+    .lane .box:nth-child(2){background:var(--pastel-b)}
+    .lane .box:nth-child(3){background:var(--pastel-c)}
+    .lane .box:nth-child(4){background:var(--pastel-d)}
+    footer{margin-top:36px;padding:24px 0;color:var(--muted);border-top:1px solid var(--ring);text-align:center}
+    @media print{header{position:static;background:#fff}.card{break-inside:avoid}a[href]:after{content:" (" attr(href) ")";font-size:11px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand"><span class="dot" aria-hidden="true"></span><span>Agentic AI × Real Estate GIS</span></div>
+      <div class="links">
+        <a href="#traditional">Traditional</a>
+        <a href="#traditional-web">Web Dev</a>
+        <a href="#agentic-approach">Agentic</a>
+        <a href="#suite">Agents</a>
+        <a href="#spar">SPAR</a>
+        <a href="#arch">Architecture</a>
+        <a href="#flow">Example Flow</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1 class="title">Agentic AI Agents for Real Estate GIS</h1>
+      <p class="subtitle">Summarizes the core agent suite, SPAR integration, architecture, and an example compliance flow.</p>
+    </section>
+
+    <!-- 0. Traditional GIS + AI (Without Agents) -->
+    <section id="traditional" class="card">
+      <h2 class="section-title">Traditional GIS + AI (Without Agents)</h2>
+      <p class="section-lead">How most AI-in-GIS workflows run today — powerful, but not autonomous.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Step</th><th>What Happens</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1️⃣ Data Input</td>
+              <td>Collect GIS layers, imagery, or property datasets</td>
+              <td>Parcel boundaries, building footprints, satellite imagery</td>
+            </tr>
+            <tr>
+              <td>2️⃣ AI Model</td>
+              <td>Run machine learning or deep learning algorithms</td>
+              <td>Detect built-up areas or classify land use types</td>
+            </tr>
+            <tr>
+              <td>3️⃣ Output</td>
+              <td>Display or export spatial results</td>
+              <td>Map showing detected properties or changes</td>
+            </tr>
+            <tr>
+              <td>4️⃣ Human Action</td>
+              <td>Analyst validates and creates reports</td>
+              <td>Review and correct data manually</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:12px">🟢 This is efficient but static — AI supports analysis, yet human intervention is needed for planning and validation.</p>
+    </section>
+
+    <!-- Traditional GIS Web Development -->
+    <section id="traditional-web" class="card">
+      <h2 class="section-title">Traditional GIS Web Development</h2>
+      <p class="section-lead">Focuses on visualization and tools: Map viewers, dashboards, GP services.</p>
+      <ul class="note">
+        <li>Every step (analysis → validation → reporting) is triggered manually by a human.</li>
+        <li>Works well for standard, rule-based tasks but doesn’t adapt or reason.</li>
+      </ul>
+      <div class="card" style="margin-top:12px">
+        <strong>Example:</strong>
+        <p class="note" style="margin:6px 0 0 0">“An analyst runs a geoprocessing model to detect new buildings and manually prepares a report.”</p>
+      </div>
+    </section>
+
+    <!-- Agentic GIS Approach -->
+    <section id="agentic-approach" class="card">
+      <h2 class="section-title">Agentic GIS Approach</h2>
+      <p class="section-lead">Introduces autonomous reasoning agents that think and act using GIS tools.</p>
+      <ul class="note">
+        <li>Each agent handles a role — Monitoring, Validation, Reporting, Audit.</li>
+        <li>Uses SPAR cycle (Sense → Plan → Act → Reflect) to continuously learn.</li>
+        <li>The GIS system becomes goal-driven instead of tool-driven.</li>
+      </ul>
+      <div class="card" style="margin-top:12px">
+        <strong>Example:</strong>
+        <p class="note" style="margin:6px 0 0 0">“An Agent monitors imagery, detects change, validates zoning rules, creates a bilingual compliance report, and learns from reviewer feedback.”</p>
+      </div>
+    </section>
+
+    <!-- 1. Core Real Estate Agentic AI Suite -->
+    <section id="suite" class="card">
+      <h2 class="section-title">1. Core Real Estate Agentic AI Suite</h2>
+      <p class="section-lead">Domain agents designed to detect, validate, explain, and learn across Real Estate workflows.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Agent</th><th>Function</th><th>Key Output</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="emoji">🏗️</span> Unauthorized Construction Agent (GeoAI)</td>
+              <td>Detects new or unpermitted buildings by comparing drone/satellite imagery with approved layouts and permit data.</td>
+              <td>GeoJSON overlay of unauthorized changes; alert map</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">✅</span> Validation Agent</td>
+              <td>Checks compliance of buildings or land parcels with zoning rules, setbacks, heights, and land-use regulations.</td>
+              <td>Pass/Fail results with evidence and citations</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧾</span> Reporting Agent</td>
+              <td>Generates bilingual (EN/AR) reports and evidence packages with spatial overlays and rule references.</td>
+              <td>PDF/HTML report + map snapshot</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧠</span> Land Valuation Agent</td>
+              <td>Predicts parcel or property value using historical transactions, location, and zoning context.</td>
+              <td>Valuation score, map visualization</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🛰️</span> Inspection Agent</td>
+              <td>Uses drone or LiDAR data to detect deviations between approved and actual site conditions.</td>
+              <td>Change map, photo evidence, deviation classification</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧩</span> Data Quality Agent</td>
+              <td>Identifies and fixes inconsistencies in property records, spatial attributes, or ownership data.</td>
+              <td>Data quality dashboard</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">📈</span> Predictive Market Analysis Agent</td>
+              <td>Analyzes and forecasts market trends (price, supply, demand).</td>
+              <td>Predictive charts and spatial dashboards</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🔔</span> Monitoring &amp; Notification Agent</td>
+              <td>Tracks updates in designated zones (permits, new developments, changes).</td>
+              <td>Real-time notifications or dashboard alerts</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧭</span> Recommendation Agent</td>
+              <td>Suggests relevant data views, analyses, or insights based on user behavior or context.</td>
+              <td>Personalized GIS dashboards</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧾</span> Audit &amp; Feedback Agent</td>
+              <td>Stores all validation decisions and improves model accuracy over time.</td>
+              <td>Versioned audit trail; learning dataset</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. SPAR Cycle Integration -->
+    <section id="spar" class="card">
+      <h2 class="section-title">2. How They Work Together (SPAR Cycle Integration)</h2>
+      <p class="section-lead">Agents collaborate through the Sense → Plan → Act → Reflect loop to automate Real Estate intelligence.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>SPAR Stage</th><th>Example Agents</th><th>Purpose</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="emoji">👁️</span> Sense</td>
+              <td>Monitoring Agent, Data Quality Agent</td>
+              <td>Collect and update real-time spatial and non-spatial data</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🧭</span> Plan</td>
+              <td>Validation Agent, Valuation Agent</td>
+              <td>Decide analysis flow or compliance checks</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">⚙️</span> Act</td>
+              <td>Unauthorized Construction Agent, Inspection Agent, Reporting Agent</td>
+              <td>Execute geoprocessing, AI model inference, and report creation</td>
+            </tr>
+            <tr>
+              <td><span class="emoji">🔁</span> Reflect</td>
+              <td>Audit Agent, Recommendation Agent</td>
+              <td>Learn from outcomes and refine workflows automatically</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Architecture -->
+    <section id="arch" class="card">
+      <h2 class="section-title">3. System Architecture Overview (Concept)</h2>
+      <p class="section-lead"><span class="chip">Data Sources → GIS + AI Engine → Agentic Layer → Dashboards / APIs</span></p>
+      <div class="diagram" aria-label="Layered conceptual architecture">
+        <div class="lane">
+          <div class="box"><strong>Data Sources</strong><br><span class="note">Drone &amp; satellite imagery, zoning shapefiles, permits, transactions</span></div>
+          <div class="box"><strong>GIS + AI Engine</strong><br><span class="note">ArcGIS Pro/Enterprise, ArcGIS API for Python, ArcPy, Deep Learning (Mask R-CNN, PointCNN, RandLA-Net)</span></div>
+          <div class="box"><strong>Agentic Layer</strong><br><span class="note">FastAPI, LangGraph, Vector DB (LLM orchestration &amp; reasoning)</span></div>
+          <div class="box"><strong>Outputs</strong><br><span class="note">Dashboards, Bilingual Reports, Notifications, Web &amp; Mobile Apps</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Example Flow -->
+    <section id="flow" class="card">
+      <h2 class="section-title">4. Example Real Estate Use Case Flow</h2>
+      <p class="section-lead">Automated compliance from detection to reporting with continuous learning.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Step</th><th>Agent</th><th>Operation</th><th>Output</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Monitoring Agent</td><td>Tracks zoning updates and new imagery</td><td>Triggers change event</td></tr>
+            <tr><td>2</td><td>Unauthorized Construction Agent</td><td>Detects new built-up areas</td><td>Change map</td></tr>
+            <tr><td>3</td><td>Validation Agent</td><td>Confirms rule compliance (setbacks, height)</td><td>Pass/Fail results</td></tr>
+            <tr><td>4</td><td>Reporting Agent</td><td>Creates bilingual compliance report</td><td>PDF + map overlay</td></tr>
+            <tr><td>5</td><td>Audit Agent</td><td>Stores decision and feedback</td><td>Knowledge graph update</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:12px">Tip: Save this page as <span class="kbd">index.html</span> in a GitHub Pages repo (Settings → Pages → Deploy from branch).</div>
+    </section>
+
+    <footer>
+      © 2025 · Aduri Sreenivas — Real Estate Agentic AI
+    </footer>
+  </main>
+</body>
+</html>
